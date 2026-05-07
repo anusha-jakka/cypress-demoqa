@@ -1,0 +1,20 @@
+{
+  "name": "demoqaproject",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run",
+    "headed": "cypress run --headed",
+    "chrome": "cypress run --browser chrome"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "axe-core": "^4.11.4",
+    "cypress": "^15.14.2",
+    "cypress-axe": "^1.7.0",
+    "cypress-plugin-tab": "^2.0.0"
+  }
+}
