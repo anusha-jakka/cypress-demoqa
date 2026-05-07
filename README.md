@@ -37,7 +37,7 @@ https://demoqa.com
 # Project Structure
 
 ```text
-cypress-demoqa-framework/
+cypress-demoqa/
 │
 ├── cypress/
 │   ├── e2e/
@@ -79,7 +79,7 @@ git clone <repository-url>
 ## Navigate to Project
 
 ```bash
-cd cypress-demoqa-framework
+cd cypress-demoqa
 ```
 
 ## Install Dependencies
@@ -109,31 +109,6 @@ npm install cypress-axe axe-core --save-dev
 ```bash
 npm install cypress-plugin-tab --save-dev
 ```
-
----
-
-# Cypress Configuration
-
-## cypress.config.js
-
-```javascript
-const { defineConfig } = require("cypress");
-
-module.exports = defineConfig({
-  e2e: {
-    baseUrl: 'https://demoqa.com',
-    viewportWidth: 1366,
-    viewportHeight: 768,
-    chromeWebSecurity: false,
-    video: true,
-
-    setupNodeEvents(on, config) {
-      // implement node event listeners here
-    },
-  },
-});
-```
-
 ---
 
 # Running Tests
@@ -269,23 +244,6 @@ Cypress.Commands.add('checkAccessibility', () => {
 - Reusable Cypress commands
 - Independent test cases
 - Clean and scalable framework structure
-
----
-
-# Future Enhancements
-
-- Mochawesome Reports
-- Allure Reporting
-- GitHub Actions CI/CD
-- Jenkins Integration
-- API Automation
-- Cross-browser Testing
-- Faker.js Integration
-- Data-driven Testing
-- Environment Configurations
-- Visual Regression Testing
-
----
 
 # Useful Commands
 
