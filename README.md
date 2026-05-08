@@ -265,5 +265,94 @@ Cypress.Commands.add('checkAccessibility', () => {
 
 ---
 
+# Example Bug Report
+
+## Bug ID
+
+BUG-001
+
+## Bug Title
+
+Practice Form allows future dates for DOB
+
+---
+## Severity
+
+Medium
+
+## Priority
+
+P2
+
+---
+## Steps to Reproduce
+
+1. Navigate to Practice Form page
+2. Enter valid user details
+3. Select the DOB calender and click on future dates
+4. Submit form
+
+## Expected Result
+
+User should not be allowed to select any future dates.
+
+## Actual Result
+
+Form submits successfully with future DOB.
+
+---
+
+## Environment
+
+| Field | Value |
+|---|---|
+| Application | DemoQA |
+| Environment | QA / Staging / Production |
+| Browser | Chrome / Edge / Firefox |
+| OS | Windows / macOS / Linux |
+| Cypress Version | 13.x |
+| Node Version | 20.x |
+
+---
+
+## Test Data
+
+| Field | Value |
+|---|---|
+| Username | testuser |
+| Password | Test@123 |
+
+---
+## Suggested Fix
+
+```text
+Disable all the dates from current date+1. Also the years drop down should display only till current year.
+```
+---
+## Screenshots / Evidence
+
+```text
+Attach screenshots, videos, logs, or Cypress screenshots here.
+```
+---
+
+## Status
+
+Open
+
+---
+## Bug ID
+
+BUG-002
+
+## Bug Title
+
+Practice Form submit form modal does not cloase on clicking close button.
+
+## Status
+
+Open
+
+---
 # Author
 Anusha Jakka 
