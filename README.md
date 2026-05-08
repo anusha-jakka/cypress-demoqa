@@ -275,7 +275,6 @@ BUG-001
 
 Practice Form allows future dates for DOB
 
----
 ## Severity
 
 Medium
@@ -284,7 +283,6 @@ Medium
 
 P2
 
----
 ## Steps to Reproduce
 
 1. Navigate to Practice Form page
@@ -300,8 +298,6 @@ User should not be allowed to select any future dates.
 
 Form submits successfully with future DOB.
 
----
-
 ## Environment
 
 | Field | Value |
@@ -313,34 +309,32 @@ Form submits successfully with future DOB.
 | Cypress Version | 13.x |
 | Node Version | 20.x |
 
----
-
 ## Test Data
 
 | Field | Value |
 |---|---|
-| Username | testuser |
-| Password | Test@123 |
+| FirstName | Anusha |
+| LastName | Jakka |
+| email | testemail@gmail.com |
+| Mobile | 9876543210 |
+| DOB | 09 May 2038 |
 
----
 ## Suggested Fix
 
 ```text
 Disable all the dates from current date+1. Also the years drop down should display only till current year.
 ```
----
+
 ## Screenshots / Evidence
 
 ```text
 Attach screenshots, videos, logs, or Cypress screenshots here.
 ```
----
 
 ## Status
 
 Open
 
----
 ## Bug ID
 
 BUG-002
